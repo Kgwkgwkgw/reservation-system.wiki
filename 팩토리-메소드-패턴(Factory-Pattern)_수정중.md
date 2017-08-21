@@ -75,21 +75,21 @@ pizza.prepare()이하는 바뀌지 않는 부분임을 알았습니다.
 이렇게 하면 Pizza 인스턴스를 만드는 일은 이제 createPizza 메소드가 맡아서 처리하게 됩니다.
 createPizza 메소드가 팩토리 메소드입니다. 
   
-`
-public abstract class PizzaStore
-    Pizza orderPizza(String type) {
-        Pizza pizza;
+
+    public abstract class PizzaStore
+        Pizza orderPizza(String type) {
+            Pizza pizza;
     
-        pizza = createPizza(type);
-        pizza.prepare();
-        pizza.bake();
-        pizza.cut();
-        pizza.box();
-        return pizza;
+            pizza = createPizza(type);
+            pizza.prepare();
+            pizza.bake();
+            pizza.cut();
+            pizza.box();
+            return pizza;
+        }
+        protected abstract Pizza createPizza(String type);
     }
-    protected abstract Pizza createPizza(String type);
-}
-`
+
 
 
 
