@@ -7,10 +7,10 @@
 (@ Wikipedia)
 
 ![](https://github.com/Kgwkgwkgw/reservation-system/blob/master/wiki/observer%20pattern%20structure.PNG?raw=true)
-
-
-
-
+  
+  
+  
+  
 ### 사용처: 언제, 어디에 쓰는가?
 
 * 객체들이 1:N의 의존성을 가질 때, 느슨한 결합(Loose coupling)을 가지도록 하고 싶은 경우
@@ -18,10 +18,10 @@
 * 한 객체의 상태가 변경되었을때, 그 객체에 의존적인 무한한 숫자의 객체들에게 자동으로 동기식의 update를 하고 싶은 경우.
 
 주로 "Event driven"소프트웨어에서 분산 이벤트 처리 시스템에서 사용된다. 자바에서도 event를 다루기 위해 사용하였고, 대부분의 GUI 툴킷에서 사용되고 있다.
-
-
-
-
+  
+  
+  
+<br>  
 ### Why: 왜 쓰는가?
 # 강한 결합도를 피하기 위해서!!
 1:N의 의존성을 갖는 객체들이 있을 때, N의 객체(이하 Observer객체) 상태를 "직접" 변경하는 1의 객체(이하 Subject객체)를 정의하는 것은 Subject 객체를 재사용하기 어렵고, 테스트하기 어렵게 만듭니다. 객체들이 이렇게 결합되어있는 상태를 강한 결합(Tight coupling)이라고 합니다. 더 풀어서 이야기 하자면, Subject 객체가 특정 Observer객체를 직접 바꾸고자 하기 때문에, 새로운 Observer객체를 추가하거나 삭제하기 어렵습니다. 
