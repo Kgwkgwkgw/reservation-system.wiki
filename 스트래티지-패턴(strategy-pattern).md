@@ -13,4 +13,4 @@
 | :------------ | 
 | quack()       |
 | swim()        |
-| display()     | 
+| display()     ||
