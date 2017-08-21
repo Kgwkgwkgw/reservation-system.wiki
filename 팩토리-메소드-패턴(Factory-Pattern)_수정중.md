@@ -26,28 +26,51 @@
 
 ### 추가 요구사항
 신제품이 출시되고, GreekPizza(그리스 피자)는 메뉴에서 제외하기로 하였습니다. 
-`Pizza orderPizza(String type) {
-    Pizza pizza;
+`
+public class PizzaStore
+    Pizza orderPizza(String type) {
+        Pizza pizza;
     
-    if(type.equals("cheese")) {
-        pizza = new CheesePizza();
-    } else if (type.equals("pepperoni") {
-        pizza = new PepperoniPizza();
-    } else if (type.equals("clam") {
-        pizza = new ClamPizza(); 
-    } else if (type.equals("veggie") {
-        pizza = new VeggiePizza(); 
-    }
+        if(type.equals("cheese")) {
+            pizza = new CheesePizza();
+        } else if (type.equals("pepperoni") {
+            pizza = new PepperoniPizza();
+        } else if (type.equals("clam") {
+            pizza = new ClamPizza(); 
+        } else if (type.equals("veggie") {
+            pizza = new VeggiePizza(); 
+        }
 
-    pizza.prepare();
-    pizza.bake();
-    pizza.cut();
-    pizza.box();
-    return pizza;
+        pizza.prepare();
+        pizza.bake();
+        pizza.cut();
+        pizza.box();
+        return pizza;
+    }
 }`
+
 위와 같이 수정하였더니, 클래스를 생성하는 부분인 if~else if블록은 변화하는 부분이었고
 pizza.prepare()이하는 바뀌지 않는 부분임을 알았습니다.
 바뀌는 부분을 캡슐화하면 변화하는 시기가 다른 코드를 분리할 수 있습니다. 
+
+위의 PizzaStore클래스를 abstract클래스로 변경하고, if~else if블록을 createPizza(추상 메서드)로 변경합니다. 
+이렇게 하면 Pizza 인스턴스를 만드는 일은 이제 createPizza 메소드가 맡아서 처리하게 됩니다.
+createPizza 메소드가 팩토리 메소드입니다. 
+  
+`
+public abstract class PizzaStore
+    Pizza orderPizza(String type) {
+        Pizza pizza;
+    
+        pizza = createPizza(type);
+        pizza.prepare();
+        pizza.bake();
+        pizza.cut();
+        pizza.box();
+        return pizza;
+    }
+    protected abstract Pizza createPizza(String type);
+}`
 
 
 
