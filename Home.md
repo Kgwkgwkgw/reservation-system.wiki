@@ -10,6 +10,19 @@ Welcome to the reservation-system wiki!
 4. 팩토리/빌드 패턴
 5. 싱글턴 패턴
 6. 커맨드 패턴
+-----------
+7. 어댑터 패턴
+8. 퍼사드 패턴
+9. 템플릿 메소드 패턴
+10. 이터레이터와 컴포지트 패턴
+11. 스테이트 패턴
+12. 프록시 패턴
+13. 컴파운드 패턴
+14. 기타 패턴
 
 
 **Architecture Design Pattern**
+- DI
+- IoC
+- MVC
+- ...
