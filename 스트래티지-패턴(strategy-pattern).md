@@ -24,8 +24,9 @@
 ![FlyBehavior 인터페이스](https://github.com/Kgwkgwkgw/reservation-system/blob/master/wiki/FlyBehavior.png?raw=true)
 (FlyBehavior 인터페이스)
 ![변경된 Duck 클래스](https://github.com/Kgwkgwkgw/reservation-system/blob/master/wiki/changedDuck.png?raw=true)
+
 (변경된 Duck 클래스) 
 
-이렇게 하면 기존 2번에서 중복된 코드들이 발생하며 재사용이 불가능한 코드들이 재사용 가능하게 됩니다. 
+이렇게 하면 기존 2번에서 발생한 문제였던, 재사용이 불가능한 코드들이 재사용 가능하게되고, 중복된 코드가 발생하지 않도록 해줍니다.
 구상 클래스(Duck을 상속한 클래스)를 생성 시에, 적절한 FlyBehavior 인터페이스를 구현한 클래스로 초기화 시켜주면 됩니다. 
 그리고 런타임시에 FlyBehavior 인터페이스를 구현한 클래스를 변경 가능한 장점도 있습니다. 
