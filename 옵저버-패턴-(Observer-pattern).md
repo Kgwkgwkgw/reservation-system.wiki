@@ -7,8 +7,7 @@
 (@ Wikipedia)
 
 ![](https://github.com/Kgwkgwkgw/reservation-system/blob/master/wiki/observer%20pattern%20structure.PNG?raw=true)
-  
-<br>     
+      
     
 ### 사용처: 언제, 어디에 쓰는가?
 
