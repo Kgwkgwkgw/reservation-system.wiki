@@ -22,7 +22,7 @@ Welcome to the reservation-system wiki!
 -----------
 ## 디자인 원칙
 - 상속보다는 구성을 활용한다. ( 구성은 인스턴스 변수로 갖는 것 )
-- 
+- 추상화된 것에 의존하도록 만든다. ( 구상 클래스에 의존하도록 만들지 않는다.)
 
 
 **Architecture Design Pattern**
