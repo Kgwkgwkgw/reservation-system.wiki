@@ -17,6 +17,7 @@ If.. public 클래스로 선언하지 않은 클래스는 ?
 
 - 같은 패키지 안에 있는 클래스에서만 인스턴스를 만들 수 있음. (But, 여전히 2개 이상 만들수 있음)
 
+-----------
 
 # 고전적인 싱글턴 패턴 구현법
 - 생성자를 **private**으로 선언!
@@ -132,6 +133,8 @@ If.. public 클래스로 선언하지 않은 클래스는 ?
 **But, 고전적인 싱글턴 패턴 코드는 Multi Thread에서 문제를 야기할 수 있다.**
 
 	1번 Thread                         	2번 Thread                 	    uniqueInstance값
+-----------
+
      public static SingletonChocolateBoiler 					null				
 	   getInstance(){
 	
@@ -150,6 +153,7 @@ If.. public 클래스로 선언하지 않은 클래스는 ?
 
 
 
+-----------
 
 #해결방법
 
@@ -164,6 +168,8 @@ If.. public 클래스로 선언하지 않은 클래스는 ?
 		}
 		return uniqueInstance;
 	}
+
+-----------
 
 #더 효율적인 방법
 
