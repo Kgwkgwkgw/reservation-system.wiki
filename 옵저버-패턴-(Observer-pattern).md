@@ -8,3 +8,6 @@
 
 ![](https://github.com/Kgwkgwkgw/reservation-system/blob/master/wiki/observer%20pattern%20structure.PNG?raw=true)
 
+
+
+### 사용처: 언제, 어디에 쓰는가?
