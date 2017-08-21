@@ -6,3 +6,5 @@
 > 소프트웨어 디자인 패턴 중 하나로, Subject라고 불리는 객체가 그것에 의존하는 Observer라는 객체들의 리스트를 가지고 있고, 어떠한 상태의 변화가 발생했을 때, 옵저버들의 메서드를 실행함으로써 옵저버들에게 상태 변화를 알리는 방식.
 (@ Wikipedia)
 
+![](reservation-system/wiki/observer pattern structure.PNG)
+
