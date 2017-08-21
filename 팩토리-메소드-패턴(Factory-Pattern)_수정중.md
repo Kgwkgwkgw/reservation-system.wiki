@@ -9,7 +9,9 @@
 
 
 
-`Pizza orderPizza(String type) {
+`
+public class PizzaStore {
+    Pizza orderPizza(String type) {
 
     Pizza pizza;
     
@@ -26,6 +28,8 @@
     pizza.cut();
     pizza.box();
     return pizza;
+
+    }
 }`
 
 
@@ -33,8 +37,10 @@
 
 ### 추가 요구사항
 신제품이 출시되고, GreekPizza(그리스 피자)는 메뉴에서 제외하기로 하였습니다. 
+
 `
-public class PizzaStore
+public class PizzaStore {
+
     Pizza orderPizza(String type) {
         Pizza pizza;
     
