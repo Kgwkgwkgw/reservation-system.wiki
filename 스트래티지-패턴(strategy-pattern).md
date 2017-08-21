@@ -8,5 +8,17 @@
 # 코드
 ### 코드를 통해 이해를 돕겠습니다. 
 
-스트래티지 패턴 적용 전, Duck 클래스가 있고, 이를 상속한 MallardDuck, RedheadDuck가 있습니다.
+스트래티지 패턴 적용 전, Duck 클래스가 있고, 이를 상속한 RubberDuck, MallardDuck, RedheadDuck가 있습니다.
+추가된 **요구 사항**은 오리들이 날 수 있도록 해야합니다.
 ![Duck, MallardDuck, RedheadDuck 클래스](https://github.com/Kgwkgwkgw/reservation-system/blob/master/wiki/startegyDuck.png?raw=true)
+
+# 해결 방안
+1. Duck클래스에 fly 메소드를 추가하여 이를 상속한 클래스가 모두 해당 메소드를 갖도록합니다.
+ => 이렇게 했을 때 문제점은 RubberDuck의 경우, 고무 오리 장난감인데 날게되는 문제점이 있습니다. 
+
+2. 인터페이스를 사용합니다. Flyable 인터페이스를 만들고 날 수 있는 오리에서 구현하도록 합니다. 
+ => 이렇게 했을 떄 문제점은 서브클래스 MallardDuck, RedheadDuck들에 fly 메소드를 각각 오버라이드 시켜줘야하고,
+   중복된 코드들이 발생하고, 재사용이 불가능한 코드가 됩니다.
+
+3. 
+
