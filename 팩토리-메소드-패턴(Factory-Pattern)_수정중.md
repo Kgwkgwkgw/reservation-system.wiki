@@ -6,7 +6,8 @@
 # 코드 
 ### 코드를 통해 이해를 돕겠습니다. 
 다음과 같이 type에 따라 피자를 생성하고, 피자를 준비하고, 굽고 포장해서 피자를 반환하는 함수가 있습니다.
-`Pizza orderPizza(String type) {
+`
+Pizza orderPizza(String type) {
     Pizza pizza;
     
     if(type.equals("cheese")) {
@@ -22,7 +23,9 @@
     pizza.cut();
     pizza.box();
     return pizza;
-}`
+}
+
+`
 
 ### 추가 요구사항
 신제품이 출시되고, GreekPizza(그리스 피자)는 메뉴에서 제외하기로 하였습니다. 
@@ -47,7 +50,8 @@ public class PizzaStore
         pizza.box();
         return pizza;
     }
-}`
+}
+`
 
 위와 같이 수정하였더니, 클래스를 생성하는 부분인 if~else if블록은 변화하는 부분이었고
 pizza.prepare()이하는 바뀌지 않는 부분임을 알았습니다.
@@ -70,7 +74,8 @@ public abstract class PizzaStore
         return pizza;
     }
     protected abstract Pizza createPizza(String type);
-}`
+}
+`
 
 
 
