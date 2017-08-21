@@ -11,7 +11,8 @@
 
 Duck 클래스가 있고, 이를 상속한 RubberDuck, MallardDuck, RedheadDuck가 있습니다.
 
-**요구 사항**은 오리들이 날 수 있도록 해야합니다.
+### **요구 사항** 
+오리들이 날 수 있도록 해야합니다.
 
 ![Duck, MallardDuck, RedheadDuck 클래스](https://github.com/Kgwkgwkgw/reservation-system/blob/master/wiki/startegyDuck.png?raw=true)
 
