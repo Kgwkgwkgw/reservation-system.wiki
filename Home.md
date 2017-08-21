@@ -20,9 +20,14 @@ Welcome to the reservation-system wiki!
 14. 기타 패턴
 
 -----------
+## 디자인 원칙
+- 상속보다는 구성을 활용한다. ( 구성은 인스턴스 변수로 갖는 것 )
+- 
+
 
 **Architecture Design Pattern**
 - DI
 - IoC
 - MVC
 - ...
+
