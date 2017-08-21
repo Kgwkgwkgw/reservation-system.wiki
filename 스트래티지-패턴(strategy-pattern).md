@@ -9,8 +9,7 @@
 ### 코드를 통해 이해를 돕겠습니다. 
 
 스트래티지 패턴 적용 전, Duck 클래스가 있고, 이를 상속한 MallardDuck, RedheadDuck가 있습니다.
-| Duck  | 
-| :------------ | 
+| Duck          | 
 | quack()       |
 | swim()        |
-| display()     ||
+| display()     |
