@@ -42,30 +42,30 @@
 ### 추가 요구사항
 신제품이 출시되고, GreekPizza(그리스 피자)는 메뉴에서 제외하기로 하였습니다. 
 
-`
-public class PizzaStore {
 
-    Pizza orderPizza(String type) {
-        Pizza pizza;
+    public class PizzaStore {
+
+        Pizza orderPizza(String type) {
+            Pizza pizza;
     
-        if(type.equals("cheese")) {
-            pizza = new CheesePizza();
-        } else if (type.equals("pepperoni") {
-            pizza = new PepperoniPizza();
-        } else if (type.equals("clam") {
-            pizza = new ClamPizza(); 
-        } else if (type.equals("veggie") {
-            pizza = new VeggiePizza(); 
-        }
+            if(type.equals("cheese")) {
+                pizza = new CheesePizza();
+            } else if (type.equals("pepperoni") {
+                pizza = new PepperoniPizza();
+            } else if (type.equals("clam") {
+                pizza = new ClamPizza(); 
+            } else if (type.equals("veggie") {
+                pizza = new VeggiePizza(); 
+            }
 
-        pizza.prepare();
-        pizza.bake();
-        pizza.cut();
-        pizza.box();
-        return pizza;
+            pizza.prepare();
+            pizza.bake();
+            pizza.cut();
+            pizza.box();
+            return pizza;
+        }
     }
-}
-`
+
 
 위와 같이 수정하였더니, 클래스를 생성하는 부분인 if~else if블록은 변화하는 부분이었고
 pizza.prepare()이하는 바뀌지 않는 부분임을 알았습니다.
