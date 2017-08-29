@@ -1,4 +1,4 @@
-[pdf 발표자료](https://github.com/Kgwkgwkgw/reservation-system/blob/master/wiki/%EB%84%A4%EC%9D%B4%EB%B2%84%EB%A0%88%EC%8A%A4%ED%8A%B8_%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4.pdf)
+[pdf 발표자료](https://github.com/Kgwkgwkgw/reservation-system/blob/master/wiki/%EB%84%A4%EB%B2%84%EB%A0%88%EC%8A%A4%ED%8A%B8_%EB%94%94%EC%9E%90%EC%9D%B8%ED%8C%A8%ED%84%B4.pdf)
 ## Design Pattern 학습 및 적용
 
 **Gof design Pattern** (Head First Design Pattern 참고)
